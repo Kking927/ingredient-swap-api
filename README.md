@@ -4,9 +4,16 @@ IngredientSwap API is a lightweight REST API built to provide quick baking ingre
 
 ---
 
-## Live Demo
+### Screenshots
 
-[https://kking927.github.io/ingredient-swap-api/](https://ingredient-swap-api-1.onrender.com/)
+![](images/screenshot.png)
+
+---
+
+## Links
+
+- [Repository](https://github.com/Kking927/ingredient-swap-api/tree/main)
+- [Live Demo](https://ingredient-swap-api-1.onrender.com/)
 
 ---
 
